@@ -11,7 +11,7 @@ Each mode looks different on purpose
   Age    : life stages - baby, child, teen (cap), adult, senior (cane, grey hair)
   Shirt colour always shows what the algorithm is doing (sorted / i / j / min_idx).
 
-How code and visuals stay synchronized
+How code and visuals stay synchronized s
 --------------------------------------
 The REAL selection_sort() function below is executed once under
 sys.settrace(). Every time Python is about to run a line of that function,
